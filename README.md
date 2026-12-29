@@ -27,9 +27,9 @@
 <!--START_SECTION:live_dashboard-->
 | Repository | Latest Activity | Updated |
 |------------|----------------|---------|
+| [CPP-DSA-Leetcode](https://github.com/jaindhruv04/CPP-DSA-Leetcode) | Time: 1 ms (98.73%) - Memory: 14.9 MB (40.30%) - LeetSync | 2026-12-29 |
 | [careeros](https://github.com/jaindhruv04/careeros) | feat: enhance EditDSAForm and DSAContext for improved proble | 2026-11-15 |
 | [solar](https://github.com/jaindhruv04/solar) | docs: rewrite Solar README with verified features and setup | 2026-11-09 |
-| [Resolve](https://github.com/jaindhruv04/Resolve) | Revise README for C++17 and feature enhancements | 2026-11-09 |
 
 <!--END_SECTION:live_dashboard-->
 
@@ -68,11 +68,11 @@
 </tr>
 <tr>
 <td>Total Commits</td>
-<td>422</td>
+<td>424</td>
 </tr>
 <tr>
 <td>Current Streak</td>
-<td>0 days</td>
+<td>1 days</td>
 </tr>
 </table>
 <!--END_SECTION:github_analytics-->
